@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://electricien-marrakech-mh.site/sitemap.xml
+Sitemap: https://electricienmarrakechmh.site/sitemap.xml
